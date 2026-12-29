@@ -1,0 +1,10 @@
+>uji IUPAC mode=reverse_complement
+acgtWSNDHBVKMRYGCAT
+>uji IUPAC mode=complement
+TACGYRMKVBHDNSWtgca
+>uji IUPAC mode=reverse
+tgcaWSNHDVBMKYRCGTA
+>uji IUPAC mode=rna_untai_koding
+AUGCRYKMBVDHNSWacgu
+>uji IUPAC mode=rna_dari_untai_cetakan
+acguWSNDHBVKMRYGCAU

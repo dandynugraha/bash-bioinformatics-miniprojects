@@ -1,0 +1,24 @@
+Ligan: NAG (56 atom), cutoff 5 A
+Rantai Nomor  Residu    Jarak  AtomProt   AtomLigan
+A      53     ASN       1.44   ND2        C1/NAG904
+A      546    ASN       1.44   ND2        C1/NAG902
+A      90     ASN       1.44   ND2        C1/NAG903
+C      343    ASN       1.44   ND2        C1/NAG601
+A      420    SER       3.12   OG         C7/NAG902
+A      57     GLU       3.19   OE1        O6/NAG904
+A      545    SER       3.61   CB         C8/NAG902
+C      342    PHE       3.70   CB         C8/NAG601
+A      417    HIS       3.71   ND1        C8/NAG902
+A      55     THR       3.79   OG1        O6/NAG904
+C      338    PHE       3.84   O          C8/NAG601
+C      368    LEU       3.95   CD2        C8/NAG601
+A      92     THR       3.96   OG1        C1/NAG903
+A      340    GLN       4.05   OE1        N2/NAG904
+A      26     LYS       4.13   NZ         O5/NAG903
+A      58     ASN       4.13   ND2        O5/NAG904
+C      339    GLY       4.17   N          C8/NAG601
+A      93     VAL       4.53   CG2        C1/NAG903
+A      91     LEU       4.76   N          C8/NAG903
+Jumlah residu: 19
+PyMOL: select situs, (chain A and resi 53+546+90+420+57+545+417+55+92+340+26+58+93+91) or (chain C and resi 343+342+338+368+339)
+Tabel ditulis ke hasil/mp10/nag_semua_5A.tsv

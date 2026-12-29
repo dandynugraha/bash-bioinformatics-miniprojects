@@ -1,0 +1,4 @@
+Gen      Lokasi                    Panjang  Awal  Akhir  Cocok
+pst      complement(4815..5888)       1074   ATG    TAA     YA
+RS22245  complement(7789..8088)        300   ATG    TAA     YA
+RS22250  complement(8088..8429)        342   ATG    TAA     YA

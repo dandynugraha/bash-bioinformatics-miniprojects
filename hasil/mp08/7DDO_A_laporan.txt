@@ -1,0 +1,9 @@
+Atom dibaca (MODEL 1)        :   6468
+Atom protein disimpan        :   4870
+Dibuang - rantai lain        :   1548
+Dibuang - altLoc selain A    :      7
+Dibuang - air                :      0
+Dibuang - ligan/ion          :     43
+Dibuang - hidrogen           :      0
+File keluaran                : hasil/mp08/7DDO_A_bersih.pdb
+File ligan ZN                : hasil/mp08/7DDO_A_ZN.pdb (1 atom)

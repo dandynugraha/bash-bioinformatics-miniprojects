@@ -1,0 +1,18 @@
+=================== data/dna/uji_rusak.fa ===================
+Jumlah sekuen        : 3
+Total panjang        : 13 bp
+Terpanjang/terpendek : 8 / 0 bp
+Rerata / median      : 4.3 / 5.0 bp
+N50 / L50            : 8 bp / 1
+Komposisi (%)        : A 18.18  C 18.18  G 18.18  T 9.09  N 18.18
+GC tanpa N           : 57.14%
+Basa ambigu (IUPAC)  : 2
+Sekuen kosong        : 1 c
+Sekuen non-IUPAC     : 1 a(*X)
+ID ganda             : 1 a
+
+  ID                                     Panjang     GC%
+  a                                            8  50.00%
+  a                                            5  66.67%
+  c                                            0      NA
+

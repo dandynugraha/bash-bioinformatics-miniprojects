@@ -1,0 +1,16 @@
+=================== data/dna/NC_000932.fna ===================
+Jumlah sekuen        : 1
+Total panjang        : 154478 bp
+Terpanjang/terpendek : 154478 / 154478 bp
+Rerata / median      : 154478.0 / 154478.0 bp
+N50 / L50            : 154478 bp / 1
+Komposisi (%)        : A 31.43  C 18.45  G 17.85  T 32.28  N 0.00
+GC tanpa N           : 36.29%
+Basa ambigu (IUPAC)  : 0
+Sekuen kosong        : 0
+Sekuen non-IUPAC     : 0
+ID ganda             : 0
+
+  ID                                     Panjang     GC%
+  NC_000932.1                             154478  36.29%
+

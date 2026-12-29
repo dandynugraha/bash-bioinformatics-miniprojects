@@ -1,0 +1,21 @@
+ID PDB        : 1A8O
+Klasifikasi   : VIRAL PROTEIN
+Tanggal       : 27-MAR-98
+Judul         : HIV CAPSID C-TERMINAL DOMAIN
+Metode        : X-RAY DIFFRACTION
+Resolusi      : 1.70 ANGSTROMS.
+Jumlah MODEL  : 1
+
+Molekul:
+  - HIV CAPSID (rantai A)
+Organisme:
+  - HUMAN IMMUNODEFICIENCY VIRUS 1
+
+Rantai  Residu   Atom  Nomor
+A           70    556  151-220
+Residu termodifikasi: MSE x 4 (dihitung sebagai bagian rantai)
+
+Atom HETATM   : 120
+Molekul air   : 88
+Ligan/ion     : 0
+SSBOND        : 1

@@ -1,0 +1,18 @@
+File  : data/pdb/2BEG.pdb
+Residu: ALA
+
+Rantai       ALA    Total   Persen   SEQRES
+------      ----    -----   ------   ------
+A              3       26   11.54%        4
+B              3       26   11.54%        4
+C              3       26   11.54%        4
+D              3       26   11.54%        4
+E              3       26   11.54%        4
+TOTAL         15      130   11.54%       20
+
+Nomor residu ALA per rantai:
+  Rantai A: 21 30 42
+  Rantai B: 21 30 42
+  Rantai C: 21 30 42
+  Rantai D: 21 30 42
+  Rantai E: 21 30 42

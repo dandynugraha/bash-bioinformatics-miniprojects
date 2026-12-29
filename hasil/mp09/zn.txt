@@ -1,0 +1,8 @@
+Atom terpilih : 1
+Pusat geometri:   78.696   84.715   76.442
+Pusat massa   :   78.696   84.715   76.442
+Minimum       :   78.696   84.715   76.442
+Maksimum      :   78.696   84.715   76.442
+Ukuran kotak  : 20.000 x 20.000 x 20.000 A (padding 5, minimum 20)
+Volume kotak  : 8000.0 A^3
+Konfigurasi Vina ditulis ke hasil/mp09/vina_zn.txt

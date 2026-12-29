@@ -1,0 +1,11 @@
+File: data/pdb/7DDO.pdb
+Heliks total        : 35
+  alpha-heliks (1)  : 25
+  heliks 3-10 (5)   : 10
+Beta-strand         : 13
+Beta-sheet          : 5
+
+Rantai   Residu   %Heliks   %Strand  %Lainnya
+A           597     69.7%      2.5%     27.8%
+C           194     12.4%     20.1%     67.5%
+TOTAL       791     55.6%      6.8%     37.5%

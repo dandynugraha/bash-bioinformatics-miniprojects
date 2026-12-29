@@ -1,0 +1,30 @@
+File: data/pdb/1A8O.pdb
+Kode 1  Jumlah  Persen  Nama           Histogram
+ALA  A       6   8.57%  Alanin         #########
+GLU  E       6   8.57%  Glutamat       #########
+LEU  L       6   8.57%  Leusin         #########
+THR  T       6   8.57%  Treonin        #########
+GLN  Q       5   7.14%  Glutamin       #######
+LYS  K       5   7.14%  Lisin          #######
+ARG  R       4   5.71%  Arginin        ######
+ASP  D       4   5.71%  Aspartat       ######
+GLY  G       4   5.71%  Glisin         ######
+MET  M       4   5.71%  Metionin       ######
+PRO  P       4   5.71%  Prolin         ######
+ASN  N       3   4.29%  Asparagin      ####
+VAL  V       3   4.29%  Valin          ####
+CYS  C       2   2.86%  Sistein        ###
+ILE  I       2   2.86%  Isoleusin      ###
+PHE  F       2   2.86%  Fenilalanin    ###
+TYR  Y       2   2.86%  Tirosin        ###
+SER  S       1   1.43%  Serin          #
+TRP  W       1   1.43%  Triptofan      #
+HIS  H       0   0.00%  Histidin       
+
+Total residu standar: 70
+Nonpolar alifatik    :   29 (41.43%)
+Aromatik             :    5 (7.14%)
+Polar tak bermuatan  :   17 (24.29%)
+Bermuatan positif    :    9 (12.86%)
+Bermuatan negatif    :   10 (14.29%)
+GRAVY               : -0.623

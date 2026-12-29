@@ -1,0 +1,30 @@
+File: data/pdb/7DDO.pdb
+Kode 1  Jumlah  Persen  Nama           Histogram
+LEU  L      73   9.23%  Leusin         #########
+ASN  N      57   7.21%  Asparagin      #######
+GLU  E      53   6.70%  Glutamat       #######
+ALA  A      49   6.19%  Alanin         ######
+SER  S      49   6.19%  Serin          ######
+VAL  V      48   6.07%  Valin          ######
+GLY  G      47   5.94%  Glisin         ######
+THR  T      45   5.69%  Treonin        ######
+TYR  Y      43   5.44%  Tirosin        #####
+ASP  D      42   5.31%  Aspartat       #####
+LYS  K      41   5.18%  Lisin          #####
+PHE  F      41   5.18%  Fenilalanin    #####
+PRO  P      37   4.68%  Prolin         #####
+GLN  Q      35   4.42%  Glutamin       ####
+ILE  I      28   3.54%  Isoleusin      ####
+ARG  R      27   3.41%  Arginin        ###
+TRP  W      22   2.78%  Triptofan      ###
+MET  M      21   2.65%  Metionin       ###
+HIS  H      17   2.15%  Histidin       ##
+CYS  C      16   2.02%  Sistein        ##
+
+Total residu standar: 791
+Nonpolar alifatik    :  303 (38.31%)
+Aromatik             :  106 (13.40%)
+Polar tak bermuatan  :  202 (25.54%)
+Bermuatan positif    :   85 (10.75%)
+Bermuatan negatif    :   95 (12.01%)
+GRAVY               : -0.413

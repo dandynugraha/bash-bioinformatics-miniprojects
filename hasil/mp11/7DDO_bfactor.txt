@@ -1,0 +1,14 @@
+File: data/pdb/7DDO.pdb
+Rantai  N_CA   Rerata      SD     Min    Maks    RMSF(A)
+A        597    54.22   17.38   23.24  114.17       1.44
+C        194    82.65   26.53   38.39  131.68       1.77
+
+Paling fleksibel (B tertinggi):
+  C ASN 519   B=131.68  z=+1.85  RMSF=2.24 A
+  C LEU 518   B=130.76  z=+1.81  RMSF=2.23 A
+  C ALA 520   B=129.58  z=+1.77  RMSF=2.22 A
+Paling kaku (B terendah):
+  A LEU 520   B= 23.24  z=-1.78  RMSF=0.94 A
+  A TYR 516   B= 26.61  z=-1.59  RMSF=1.01 A
+  A GLY 405   B= 26.81  z=-1.58  RMSF=1.01 A
+Profil per residu ditulis ke hasil/mp11/7DDO_bfactor.tsv

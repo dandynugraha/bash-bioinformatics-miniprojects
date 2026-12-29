@@ -1,0 +1,11 @@
+File: data/pdb/7DDO.pdb
+
+Rantai   ASP   GLU   LYS   ARG   HIS   Neg   Pos  Total   %Muatan   Net(pH7)
+A         33    47    34    18    16    80    52    597    22.11%        -28
+C          9     6     7     9     1    15    16    194    15.98%         +1
+TOTAL     42    53    41    27    17    95    68    791    20.61%        -27
+
+Muatan bersih skenario 1 (pH 7, His netral) : -27
+Muatan bersih skenario 2 (pH < 6, His +1)  : -10
+
+Daftar 180 residu bermuatan ditulis ke hasil/mp02/7DDO_bermuatan.tsv

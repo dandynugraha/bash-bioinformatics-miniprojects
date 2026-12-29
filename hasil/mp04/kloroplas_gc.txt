@@ -1,0 +1,9 @@
+ID                                       Panjang       GC%
+NC_000932.1                               154478    36.29%
+
+Komposisi total: A=48546 C=28496 G=27570 T=49866
+GC total       : 36.29%
+
+Jendela 5000 bp, langkah 2500 bp: 60 jendela -> hasil/mp04/kloroplas_gc.tsv
+GC terendah : 27.92% (posisi 110001-115000)
+GC tertinggi: 53.10% (posisi 132501-137500)

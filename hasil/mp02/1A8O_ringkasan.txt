@@ -1,0 +1,8 @@
+File: data/pdb/1A8O.pdb
+
+Rantai   ASP   GLU   LYS   ARG   HIS   Neg   Pos  Total   %Muatan   Net(pH7)
+A          4     6     5     4     0    10     9     70    27.14%         -1
+TOTAL      4     6     5     4     0    10     9     70    27.14%         -1
+
+Muatan bersih skenario 1 (pH 7, His netral) : -1
+Muatan bersih skenario 2 (pH < 6, His +1)  : -1

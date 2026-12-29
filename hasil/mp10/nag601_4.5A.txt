@@ -1,0 +1,9 @@
+Ligan: NAG rantai C nomor 601 (14 atom), cutoff 4.5 A
+Rantai Nomor  Residu    Jarak  AtomProt   AtomLigan
+C      343    ASN       1.44   ND2        C1/NAG601
+C      342    PHE       3.70   CB         C8/NAG601
+C      338    PHE       3.84   O          C8/NAG601
+C      368    LEU       3.95   CD2        C8/NAG601
+C      339    GLY       4.17   N          C8/NAG601
+Jumlah residu: 5
+PyMOL: select situs, (chain C and resi 343+342+338+368+339)

@@ -1,0 +1,10 @@
+File: data/pdb/1A8O.pdb
+Heliks total        : 5
+  alpha-heliks (1)  : 5
+  heliks 3-10 (5)   : 0
+Beta-strand         : 0
+Beta-sheet          : 0
+
+Rantai   Residu   %Heliks   %Strand  %Lainnya
+A            70     64.3%      0.0%     35.7%
+TOTAL        70     64.3%      0.0%     35.7%

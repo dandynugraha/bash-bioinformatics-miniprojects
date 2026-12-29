@@ -1,0 +1,17 @@
+File: data/pdb/1A8O.pdb
+Rantai  N_CA   Rerata      SD     Min    Maks    RMSF(A)
+A         70    19.20    5.54   11.32   31.07       0.85
+
+Paling fleksibel (B tertinggi):
+  A ALA 204   B= 31.07  z=+2.14  RMSF=1.09 A
+  A GLY 220   B= 31.02  z=+2.13  RMSF=1.09 A
+  A LEU 205   B= 30.07  z=+1.96  RMSF=1.07 A
+  A GLN 176   B= 30.02  z=+1.95  RMSF=1.07 A
+  A ASP 197   B= 29.38  z=+1.84  RMSF=1.06 A
+Paling kaku (B terendah):
+  A VAL 165   B= 11.32  z=-1.42  RMSF=0.66 A
+  A MSE 215   B= 11.55  z=-1.38  RMSF=0.66 A
+  A ARG 154   B= 11.56  z=-1.38  RMSF=0.66 A
+  A TYR 164   B= 11.74  z=-1.35  RMSF=0.67 A
+  A MSE 214   B= 12.33  z=-1.24  RMSF=0.68 A
+Profil per residu ditulis ke hasil/mp11/1A8O_bfactor.tsv

@@ -1,0 +1,25 @@
+=================== data/dna/NC_005816.ffn ===================
+Jumlah sekuen        : 10
+Total panjang        : 5814 bp
+Terpanjang/terpendek : 1074 / 195 bp
+Rerata / median      : 581.4 / 427.5 bp
+N50 / L50            : 939 bp / 3
+Komposisi (%)        : A 29.58  C 22.03  G 23.91  T 24.48  N 0.00
+GC tanpa N           : 45.94%
+Basa ambigu (IUPAC)  : 0
+Sekuen kosong        : 0
+Sekuen non-IUPAC     : 0
+ID ganda             : 0
+
+  ID                                     Panjang     GC%
+  ref|NC_005816.1|:87-1109                  1023  52.79%
+  ref|NC_005816.1|:1106-1888                 783  50.45%
+  ref|NC_005816.1|:2925-3119                 195  50.26%
+  ref|NC_005816.1|:3486-3857                 372  58.60%
+  ref|NC_005816.1|:4343-4780                 438  32.88%
+  ref|NC_005816.1|:c5888-4815               1074  39.20%
+  ref|NC_005816.1|:6005-6421                 417  49.16%
+  ref|NC_005816.1|:6664-7602                 939  41.85%
+  ref|NC_005816.1|:c8088-7789                300  45.67%
+  ref|NC_005816.1|:c8360-8088                273  43.96%
+

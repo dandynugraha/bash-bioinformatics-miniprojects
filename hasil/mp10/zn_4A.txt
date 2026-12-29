@@ -1,0 +1,9 @@
+Ligan: ZN (1 atom), cutoff 4.0 A
+Rantai Nomor  Residu    Jarak  AtomProt   AtomLigan
+A      402    GLU       2.06   OE1        ZN/ZN901
+A      378    HIS       2.14   NE2        ZN/ZN901
+A      374    HIS       2.20   NE2        ZN/ZN901
+A      375    GLU       3.95   OE2        ZN/ZN901
+Jumlah residu: 4
+PyMOL: select situs, (chain A and resi 402+378+374+375)
+Tabel ditulis ke hasil/mp10/zn_4A.tsv

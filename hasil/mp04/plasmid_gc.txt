@@ -1,0 +1,5 @@
+ID                                       Panjang       GC%
+NC_005816.1                                 9609    45.26%
+
+Komposisi total: A=2792 C=2250 G=2099 T=2468
+GC total       : 45.26%

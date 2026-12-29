@@ -1,0 +1,14 @@
+File: data/pdb/2BEG.pdb
+Heliks total        : 0
+  alpha-heliks (1)  : 0
+  heliks 3-10 (5)   : 0
+Beta-strand         : 10
+Beta-sheet          : 2
+
+Rantai   Residu   %Heliks   %Strand  %Lainnya
+A            26      0.0%     76.9%     23.1%
+B            26      0.0%     76.9%     23.1%
+C            26      0.0%     76.9%     23.1%
+D            26      0.0%     76.9%     23.1%
+E            26      0.0%     76.9%     23.1%
+TOTAL       130      0.0%     76.9%     23.1%

@@ -1,0 +1,25 @@
+File: data/pdb/2BEG.pdb
+Rantai  N_CA   Rerata      SD     Min    Maks    RMSF(A)
+A         26     0.00    0.00    0.00    0.00       0.00
+PERINGATAN: rantai A, semua B-factor sama (0.00); khas struktur NMR atau model.
+B         26     0.00    0.00    0.00    0.00       0.00
+PERINGATAN: rantai B, semua B-factor sama (0.00); khas struktur NMR atau model.
+C         26     0.00    0.00    0.00    0.00       0.00
+PERINGATAN: rantai C, semua B-factor sama (0.00); khas struktur NMR atau model.
+D         26     0.00    0.00    0.00    0.00       0.00
+PERINGATAN: rantai D, semua B-factor sama (0.00); khas struktur NMR atau model.
+E         26     0.00    0.00    0.00    0.00       0.00
+PERINGATAN: rantai E, semua B-factor sama (0.00); khas struktur NMR atau model.
+
+Paling fleksibel (B tertinggi):
+  A LEU 17    B=  0.00  z=+0.00  RMSF=0.00 A
+  A VAL 18    B=  0.00  z=+0.00  RMSF=0.00 A
+  A PHE 19    B=  0.00  z=+0.00  RMSF=0.00 A
+  A PHE 20    B=  0.00  z=+0.00  RMSF=0.00 A
+  A ALA 21    B=  0.00  z=+0.00  RMSF=0.00 A
+Paling kaku (B terendah):
+  A LEU 17    B=  0.00  z=+0.00  RMSF=0.00 A
+  A VAL 18    B=  0.00  z=+0.00  RMSF=0.00 A
+  A PHE 19    B=  0.00  z=+0.00  RMSF=0.00 A
+  A PHE 20    B=  0.00  z=+0.00  RMSF=0.00 A
+  A ALA 21    B=  0.00  z=+0.00  RMSF=0.00 A

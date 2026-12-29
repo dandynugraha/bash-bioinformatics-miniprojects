@@ -1,0 +1,9 @@
+Atom dibaca (MODEL 1)        :    644
+Atom protein disimpan        :    556
+  termasuk MSE diubah ke MET  :     32
+Dibuang - rantai lain        :      0
+Dibuang - altLoc selain A    :      0
+Dibuang - air                :     88
+Dibuang - ligan/ion          :      0
+Dibuang - hidrogen           :      0
+File keluaran                : hasil/mp08/1A8O_bersih.pdb

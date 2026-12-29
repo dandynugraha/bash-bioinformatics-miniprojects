@@ -1,0 +1,12 @@
+File  : data/pdb/1A8O.pdb
+Residu: MET
+
+Rantai       MET    Total   Persen   SEQRES
+------      ----    -----   ------   ------
+A              4       70    5.71%        4
+TOTAL          4       70    5.71%        4
+
+(termasuk 4 residu termodifikasi HETATM)
+
+Nomor residu MET per rantai:
+  Rantai A: 151(MSE) 185(MSE) 214(MSE) 215(MSE)

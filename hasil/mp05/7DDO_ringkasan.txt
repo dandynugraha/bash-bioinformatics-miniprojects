@@ -1,0 +1,28 @@
+ID PDB        : 7DDO
+Klasifikasi   : HYDROLASE/VIRAL PROTEIN
+Tanggal       : 29-OCT-20
+Judul         : CRYO-EM STRUCTURE OF HUMAN ACE2 AND GD/1/2019 RBD
+Metode        : ELECTRON MICROSCOPY
+Resolusi      : 3.40 ANGSTROMS.
+Jumlah MODEL  : 1
+
+Molekul:
+  - ANGIOTENSIN-CONVERTING ENZYME 2 (rantai A)
+  - SPIKE PROTEIN S1 (rantai C)
+Organisme:
+  - HOMO SAPIENS
+  - PANGOLIN CORONAVIRUS
+
+Rantai  Residu   Atom  Nomor
+A          597   4877  19-615
+C          194   1534  333-526
+
+Atom HETATM   : 57
+Molekul air   : 0
+Ligan/ion     : 5
+  ZN   rantai A nomor 901     1 atom
+  NAG  rantai A nomor 902    14 atom
+  NAG  rantai A nomor 903    14 atom
+  NAG  rantai A nomor 904    14 atom
+  NAG  rantai C nomor 601    14 atom
+SSBOND        : 7

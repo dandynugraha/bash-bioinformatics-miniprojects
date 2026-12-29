@@ -1,0 +1,12 @@
+File  : data/pdb/7DDO.pdb
+Residu: HIS
+
+Rantai       HIS    Total   Persen   SEQRES
+------      ----    -----   ------   ------
+A             16      597    2.68%       16
+C              1      194    0.52%        1
+TOTAL         17      791    2.15%       17
+
+Nomor residu HIS per rantai:
+  Rantai A: 34 195 228 239 241 265 345 373 374 378 401 417 493 505 535 540
+  Rantai C: 498
